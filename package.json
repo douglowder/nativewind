@@ -85,7 +85,7 @@
   ],
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.4.2",
-    "@react-native/typescript-config": "^0.80.1",
+    "@react-native/typescript-config": "^0.81.0",
     "@tailwindcss/postcss": "^4.1.11",
     "@testing-library/react-native": "^13.2.0",
     "@types/debug": "^4.1.12",
