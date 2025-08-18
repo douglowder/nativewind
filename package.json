@@ -134,5 +134,8 @@
   "eslintIgnore": [
     "node_modules/",
     "dist/"
-  ]
+  ],
+  "resolutions": {
+    "lightningcss": "1.30.1"
+  }
 }
